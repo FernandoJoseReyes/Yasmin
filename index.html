@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🎉 Feliz Cumpleaños Yasmin 🎂</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Sacramento&display=swap" rel="stylesheet">
+  <script src="js/index.js" defer></script>
+</head>
+<body>
+  <!-- Pantalla de inicio -->
+  <div id="loaded">
+    <div class="welcome-box">
+      <h1>🎉 ¡Hola Yasmin! 🎉</h1>
+      <p>Toca el botón para comenzar tu sorpresa ✨</p>
+      <button onclick="proceed()">🎂 Abrir regalo</button>
+    </div>
+  </div>
+
+  <!-- Canvas efectos (confeti, globos, fuegos artificiales) -->
+  <canvas id="effects"></canvas>
+
+  <main>
+    <!-- Vela animada -->
+    <div class="candle-area">
+      <div id="flame"></div>
+      <div id="wick"></div>
+      <div id="candle"></div>
+      <div id="layer1"></div>
+      <div id="layer2"></div>
+    </div>
+
+    <!-- Cabecera -->
+    <header>
+      <h1>💖 Feliz Cumpleaños <u>Yasmin</u> 💖</h1>
+      <h3>
+       Hoy en este dia especial celebramos no solo un año más de tu vida🥳 , sino también todas las guerras que has ganado a lo largo de este año . Eres la chica mas increíble, valiente y hermosa del mundo ..<br>
+        Espero que este día esté lleno de risas, amor y sorpresas. Te mereces todo lo mejor en este nuevo año que comienzas. ¡Que todos tus sueños se hagan realidad, que Dios cumpla los desos de tu corazon!🎓 <br>
+        Gracias por ser esa persona tan especial en mi vida. ¡Eres la mejor!🫶
+       <br>
+        👑¡Eres la princesa mas increibe del mundo!👑
+      </h3>
+      <p>
+        “Exitos en todo .. te admiro un monton ¡te quiero!”💙🌸
+      </p>
+    </header>
+
+    <!-- Mensaje especial -->
+    <section class="con">
+      <h2 class="detail d">
+           "Mira que te mando que te esfuerces y seas valiente. No temas ni desmayes, porque el Señor tu Dios estará contigo en dondequiera que vayas." (Josué 1:9). <span class="heart">&hearts;</span> <br> 
+      </h2>
+    </section>
+
+    <!-- Tarjeta animada -->
+    <div class="card" onclick="openCard(this)">
+      <div class="front">
+        <img src="https://media.giphy.com/media/VzereRM1AcDPngPGxv/giphy.gif" height="400" width="300">
+      </div>
+      <div class="back">
+        <h2>🎂 ¡Feliz cumpleaños! 🎂</h2>
+        <p>Con todo mi cariño Para la chica mas hermosa del mundo ❤️</p>
+      </div>
+    </div>
+
+    <!-- Música oculta -->
+    <audio id="a" style="display:none;" loop>
+      <source src="https://dl.dropbox.com/s/7wm3a36z7thwtr7/Best%20Happy%20Birthday%20To%20You%20Happy%20Birthday%20Songs%202020.mp3?dl=0">
+    </audio>
+  </main>
+</body>
+</html>

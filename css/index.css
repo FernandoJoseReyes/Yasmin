@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #ffe6f0, #fff);
+  font-family: 'Handlee', cursive;
+  color: #333;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Pantalla de inicio */
+#loaded {
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.welcome-box {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  animation: fadeIn 2s ease;
+}
+.welcome-box h1 {
+  font-family: 'Sacramento', cursive;
+  font-size: 3em;
+  margin-bottom: 10px;
+  color: #ff4081;
+}
+button {
+  font-size: 20px;
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255,64,129,0.6);
+  transition: transform 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Cabecera */
+header {
+  border: solid 3px #ff80ab;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  background-color: #fff0f5;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+header img {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  border: 3px solid #ff4081;
+}
+h1 {
+  color: #d81b60;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+}
+h3 {
+  color: #444;
+}
+.con {
+  background: #ff80ab;
+  color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 600px;
+}
+.d {
+  font-size: 2em;
+}
+.heart {
+  animation: beat 1s infinite;
+  display: inline-block;
+  color: yellow;
+}
+@keyframes beat {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Vela */
+.candle-area {
+  margin: 20px auto;
+}
+#layer1, #layer2 {
+  height: 40px;
+  width: 325px;
+  border-radius: 15px;
+  margin: 5px auto;
+}
+#layer1 {
+  background: linear-gradient(#f48fb1, #f06292);
+}
+#layer2 {
+  background: linear-gradient(#f8bbd0, #f48fb1);
+}
+#candle {
+  height: 60px;
+  width: 20px;
+  background: linear-gradient(to right, deeppink, red, deeppink);
+  border-radius: 5px 5px 0 0;
+  margin: 0 auto;
+}
+#wick {
+  height: 25px;
+  width: 4px;
+  background: #333;
+  margin: 0 auto;
+}
+#flame {
+  background: radial-gradient(circle, yellow 40%, orange 60%, red 80%);
+  height: 30px;
+  width: 20px;
+  border-radius: 50%;
+  margin: 0 auto 10px auto;
+  box-shadow: 0 0 20px 10px gold, 0 -10px 20px orange;
+  animation: flicker 1s infinite alternate;
+}
+@keyframes flicker {
+  0% { transform: rotate(-5deg) scale(1); opacity: 0.9; }
+  50% { transform: rotate(5deg) scale(1.1); opacity: 1; }
+  100% { transform: rotate(-3deg) scale(0.95); opacity: 0.8; }
+}
+
+/* Tarjeta */
+.card {
+  width: 300px;
+  height: 400px;
+  margin: 40px auto;
+  perspective: 1000px;
+  cursor: pointer;
+}
+.front, .back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  transition: transform 1s;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.front {
+  transform: rotateY(0);
+}
+.back {
+  background: #ec407a;
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card.open .front {
+  transform: rotateY(-180deg);
+}
+.card.open .back {
+  transform: rotateY(0);
+}
+
+/* Canvas efectos */
+#effects {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
